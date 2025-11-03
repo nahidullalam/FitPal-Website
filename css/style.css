@@ -1,0 +1,105 @@
+.gradient-background {
+  background: linear-gradient(-300deg, #ECDFCC, #1E201E, #3C3D37);
+  background-size: 180% 180%;
+  animation: gradient-animation 18s ease infinite;
+}
+
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+body {
+  font-family: "montseerat";
+}
+
+h3 {
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+.navbar-brand{
+  font-weight: 900;
+  font-size: 2rem;
+  line-height: 1.5;
+}
+
+.navbar-nav{
+  font-size: 1.2rem;
+  line-height: 1.5;
+  padding-right: 50px;
+}
+
+.main-heading{
+  font-weight: 900;
+  font-size: 3rem;
+  line-height: 1.5;
+  color: #ECDFCC;
+}
+
+.lead{
+  font-size: 1.2rem;
+  font-weight: 300;
+  line-height: 1.5;
+  color: #D3DAD9;
+
+}
+
+/* testimonial */
+
+.testimonial-h2 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #1E201E;
+}
+
+.testimonial-p {
+  font-weight: 300;
+  color: #1E201E;
+}
+
+
+/* pricing */
+
+.pricing-head {
+  font-size: 3rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color:#1E201E;
+}
+
+.pricing-p {
+  font-size: 1.2rem;
+  font-weight: 300;
+
+}
+
+.icon-square {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.75rem;
+}
+
+.profile-img {
+  height: 100px;
+  border-radius: 50%;
+}
+
+/* footer */
+
+.nav-link {
+  font-size: 1.2rem;
+  color: #ECDFCC;
+}
+
+.last{
+  font-size: 0.9rem;
+  color: #ECDFCC
+}
